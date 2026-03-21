@@ -10,6 +10,9 @@ class Author extends Model
 {
     use SoftDeletes;
 
+    /**
+     * Get the posts for the author.
+     */
     public function posts(): HasMany
     {
         return $this

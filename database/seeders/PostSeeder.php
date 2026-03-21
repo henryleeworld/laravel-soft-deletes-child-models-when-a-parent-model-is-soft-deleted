@@ -8,25 +8,23 @@ use Illuminate\Database\Seeder;
 class PostSeeder extends Seeder
 {
     /**
-     * Run the database seeds.
-     *
-     * @return void
+     * Run the database seeders.
      */
-    public function run()
+    public function run(): void
     {
         $posts = [
             [
-                'title'             => '常把「天才」二字掛在嘴邊',
+                'title'             => __('Often mentions the word "genius"'),
                 'author_id'         => 1,
                 'parent_deleted_at' => now(),
             ],
             [
-                'title'             => '個性外向粗線條又單純',
+                'title'             => __('Outgoing, bold and simple personality'),
                 'author_id'         => 1,
                 'parent_deleted_at' => null,
             ],
             [
-                'title'             => '好勝心強，在比賽中比誰都認真。',
+                'title'             => __('He is very competitive and takes the competition more seriously than anyone else.'),
                 'author_id'         => 2,
                 'parent_deleted_at' => null,
             ],

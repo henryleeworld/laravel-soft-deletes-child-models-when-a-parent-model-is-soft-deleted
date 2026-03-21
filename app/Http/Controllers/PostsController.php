@@ -7,6 +7,9 @@ use App\Models\Post;
 
 class PostsController extends Controller
 {
+    /**
+     * Display the specified resource.
+     */
     public function show() 
     {
         echo __('Total number of posts so far:') . Post::count() . PHP_EOL;

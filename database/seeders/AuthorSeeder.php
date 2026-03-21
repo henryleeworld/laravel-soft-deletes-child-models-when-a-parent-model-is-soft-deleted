@@ -8,20 +8,18 @@ use Illuminate\Database\Seeder;
 class AuthorSeeder extends Seeder
 {
     /**
-     * Run the database seeds.
-     *
-     * @return void
+     * Run the database seeders.
      */
-    public function run()
+    public function run(): void
     {
         $authors = [
             [
                 'id'   => 1,
-                'name' => '櫻木花道',
+                'name' => __('Sakuragi Hanamichi'),
             ],
             [
                 'id'   => 2,
-                'name' => '流川楓',
+                'name' => __('Rukawa Kaede'),
             ],
         ];
         Author::insert($authors);
